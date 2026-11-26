@@ -30,7 +30,10 @@
       selo.className = 'selo-mesa';
       selo.innerHTML = '<b>Mesa ' + mesa + '</b> Escolha seu prato e faça o pedido no balcão.';
       $('#abas').parentNode.insertBefore(selo, $('#abas'));
-      setTimeout(function () { $('#cardapio').scrollIntoView(); }, 50);
+      var irAoCardapio = function () { if (scrollY < 50) $('#cardapio').scrollIntoView({ behavior: 'instant' }); };
+      setTimeout(irAoCardapio, 50);
+      setTimeout(irAoCardapio, 700);
+      window.addEventListener('load', irAoCardapio);
     }
     var cod = new URLSearchParams(location.search).get('pedido');
     if (cod) acompanhar(cod.toUpperCase());
