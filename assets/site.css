@@ -353,3 +353,7 @@ h2{font-size:clamp(36px,5.4vw,56px)}
 .mosaico figcaption{position:absolute;left:8px;bottom:8px;background:var(--brasa);color:var(--tinta);font:400 17px/1 var(--script);padding:6px 10px 7px;border-radius:6px;transform:rotate(-3deg)}
 .cab .marca img{height:56px}
 @media (min-width:980px){ .hero .wrap.hero-in{grid-template-columns:1.05fr 1fr;padding-top:64px;padding-bottom:72px} .mosaico figcaption{font-size:20px} }
+
+/* selo de quem chegou pelo QR Code da mesa */
+.selo-mesa{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#FFF3C4;color:#1E120B;border:2px solid #E0A800;border-radius:14px;padding:10px 14px;margin:0 0 14px;font-weight:600}
+.selo-mesa b{background:#C62828;color:#fff;border-radius:99px;padding:2px 12px;font-family:'Lilita One',sans-serif;font-weight:400;font-size:1.1rem}

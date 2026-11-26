@@ -23,6 +23,15 @@
     S.itens = r[0] || []; S.bairros = (r[1] || []).filter(function (b) { return b.ativo !== false; }); S.cfg = r[2] || {}; S.horarios = r[3] || T.horarios;
     car = car.filter(function (l) { return S.itens.some(function (i) { return i.id === l.id; }); });
     pintarTudo();
+    // veio do QR Code da mesa (mesa/?n=3 → ?mesa=3#cardapio)
+    var mesa = (new URLSearchParams(location.search).get('mesa') || '').replace(/\D/g, '');
+    if (mesa) {
+      var selo = document.createElement('p');
+      selo.className = 'selo-mesa';
+      selo.innerHTML = '<b>Mesa ' + mesa + '</b> Escolha seu prato e faça o pedido no balcão.';
+      $('#abas').parentNode.insertBefore(selo, $('#abas'));
+      setTimeout(function () { $('#cardapio').scrollIntoView(); }, 50);
+    }
     var cod = new URLSearchParams(location.search).get('pedido');
     if (cod) acompanhar(cod.toUpperCase());
   }).catch(function () {

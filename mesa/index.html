@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kipaladar · Cardápio da mesa</title>
+<meta name="robots" content="noindex">
+<script>
+// Porta de entrada dos QR Codes das mesas (kipaladar/mesa/?n=3).
+// O QR impresso nunca muda: para mudar o destino (ex.: pedido na mesa), muda só este arquivo.
+(function () {
+  var n = (new URLSearchParams(location.search).get('n') || '').replace(/\D/g, '').slice(0, 2);
+  location.replace('../' + (n ? '?mesa=' + n : '') + '#cardapio');
+})();
+</script>
+</head><body style="font:18px system-ui;padding:24px">
+<p>Abrindo o cardápio… <a href="../#cardapio">toque aqui se não abrir</a>.</p>
+</body></html>
