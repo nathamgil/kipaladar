@@ -3,23 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kipaladar Restaurante · Prato comercial na Federação, Salvador</title>
-<meta name="description" content="Prato comercial a R$ 25 na Avenida Cardeal da Silva, Federação. Strogonoff, bife, quiabada e frango assado com arroz, feijão, macarrão e salada. Peça agora ou agende o seu almoço.">
+<title>Kipaladar · Prato comercial e almoço na Federação, Salvador</title>
+<meta name="description" content="Almoço com prato comercial a R$ 25 na Av. Cardeal da Silva, Federação, Salvador: strogonoff, bife, quiabada ou frango assado. Todo dia, 11h30 às 15h.">
+<link rel="canonical" href="https://kipaladar.com.br/">
+<meta name="robots" content="index,follow">
 <meta name="theme-color" content="#140C07">
-<meta property="og:title" content="Kipaladar Restaurante · Comida boa todo dia">
-<meta property="og:description" content="Prato comercial a R$ 25 na Federação. Peça agora ou agende o seu almoço.">
-<meta property="og:image" content="fotos/og.jpg">
+<meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Kipaladar Restaurante">
+<meta property="og:url" content="https://kipaladar.com.br/">
+<meta property="og:title" content="Kipaladar · Prato comercial e almoço na Federação, Salvador">
+<meta property="og:description" content="Prato comercial a R$ 25 na Av. Cardeal da Silva, Federação. Todo dia, das 11h30 às 15h.">
+<meta property="og:image" content="https://kipaladar.com.br/fotos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo do Kipaladar Restaurante">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kipaladar · Prato comercial e almoço na Federação, Salvador">
+<meta name="twitter:description" content="Prato comercial a R$ 25 na Av. Cardeal da Silva, Federação. Todo dia, das 11h30 às 15h.">
+<meta name="twitter:image" content="https://kipaladar.com.br/fotos/og.jpg">
+<meta name="twitter:image:alt" content="Logo do Kipaladar Restaurante">
 <link rel="icon" href="fotos/icone.png">
 <link rel="apple-touch-icon" href="fotos/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="fotos/logo.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Kaushan+Script&family=Lilita+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261126181002">
+<link rel="stylesheet" href="assets/site.css?v=20261127145428">
+<!-- SEO local · TODO (dado real, ver "A confirmar" no README):
+     telephone: omitido, o número em assets/config.js é fictício;
+     postalCode (CEP) e número do endereço: desconhecidos;
+     geo (latitude/longitude): pegar do pin do Google Meu Negócio;
+     sameAs: Instagram/Google Meu Negócio quando existirem. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Kipaladar Restaurante","servesCuisine":["Comida caseira","Prato comercial","Comida baiana"],
-"priceRange":"R$ 25","image":"fotos/og.jpg",
-"address":{"@type":"PostalAddress","streetAddress":"Avenida Cardeal da Silva, em frente ao 41","addressLocality":"Salvador","addressRegion":"BA","addressCountry":"BR","description":"Federação, ao lado do Edifício House Federação"}}
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://kipaladar.com.br/#restaurante",
+  "name": "Kipaladar Restaurante",
+  "alternateName": "Que paladar",
+  "url": "https://kipaladar.com.br/",
+  "image": "https://kipaladar.com.br/fotos/og.jpg",
+  "logo": "https://kipaladar.com.br/fotos/logo.jpg",
+  "description": "Prato comercial a R$ 25 na Federação, Salvador: strogonoff, bife, quiabada ou frango assado, com arroz, macarrão, feijão de caldo e salada.",
+  "servesCuisine": ["Brasileira", "Comida caseira"],
+  "priceRange": "R$",
+  "acceptsReservations": false,
+  "hasMenu": "https://kipaladar.com.br/#cardapio",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida Cardeal da Silva, em frente ao nº 41, ao lado do Edifício House Federação",
+    "addressLocality": "Salvador",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Federação, Salvador",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "11:30",
+    "closes": "15:00"
+  }]
+}
 </script>
 </head>
 <body>
@@ -75,7 +120,7 @@
   <div class="wrap hero-in">
    <div>
     <span class="script">Sabor e qualidade em cada prato!</span>
-    <h1>Comida boa <em>todo dia</em>, do jeito que você gosta</h1>
+    <h1>Comida boa <em>todo dia</em>, do jeito que você gosta<span class="sr"> · prato comercial e almoço na Federação, Salvador</span></h1>
     <div class="preco-hero"><b>R$ 25,00</b><span>prato comercial completo<br>com arroz, feijão, macarrão e salada</span></div>
     <div class="acoes">
       <a class="btn btn-verm" href="#cardapio"><svg class="ico"><use href="#i-sacola"/></svg>Pedir agora</a>
@@ -88,11 +133,11 @@
       <span><svg class="ico"><use href="#i-sacola"/></svg>Retirada no balcão</span>
     </div>
    </div>
-   <div class="mosaico" aria-hidden="true">
-     <figure><img src="fotos/strogonoff.jpg" alt=""><figcaption>Strogonoff</figcaption></figure>
-     <figure><img src="fotos/bife.jpg" alt=""><figcaption>Bife de carne</figcaption></figure>
-     <figure><img src="fotos/quiabada.jpg" alt=""><figcaption>Quiabada</figcaption></figure>
-     <figure><img src="fotos/frango.jpg" alt=""><figcaption>Frango assado</figcaption></figure>
+   <div class="mosaico">
+     <figure><img src="fotos/strogonoff.jpg" alt="Prato comercial de strogonoff do Kipaladar" width="900" height="279" fetchpriority="high"><figcaption>Strogonoff</figcaption></figure>
+     <figure><img src="fotos/bife.jpg" alt="Prato comercial de bife de carne do Kipaladar" width="900" height="263"><figcaption>Bife de carne</figcaption></figure>
+     <figure><img src="fotos/quiabada.jpg" alt="Prato comercial de quiabada do Kipaladar" width="900" height="273"><figcaption>Quiabada</figcaption></figure>
+     <figure><img src="fotos/frango.jpg" alt="Prato comercial de frango assado do Kipaladar" width="900" height="253"><figcaption>Frango assado</figcaption></figure>
    </div>
   </div>
 </section>
@@ -135,10 +180,10 @@
     <h2>Acompanhamentos</h2>
     <p class="lead" style="color:#E6D6C2">O prato comercial já vem completo. Não gosta de algum? Desmarque na hora de pedir.</p>
     <div class="acomp-grid">
-      <figure><img src="fotos/arroz.jpg" alt="Arroz branco soltinho" loading="lazy"><figcaption>Arroz</figcaption></figure>
-      <figure><img src="fotos/macarrao.jpg" alt="Macarrão" loading="lazy"><figcaption>Macarrão</figcaption></figure>
-      <figure><img src="fotos/feijao.jpg" alt="Feijão de caldo" loading="lazy"><figcaption>Feijão de caldo</figcaption></figure>
-      <figure><img src="fotos/salada.jpg" alt="Salada de alface, tomate e cebola" loading="lazy"><figcaption>Salada</figcaption></figure>
+      <figure><img src="fotos/arroz.jpg" alt="Arroz branco, acompanhamento do prato comercial" width="520" height="282" loading="lazy"><figcaption>Arroz</figcaption></figure>
+      <figure><img src="fotos/macarrao.jpg" alt="Macarrão, acompanhamento do prato comercial" width="520" height="282" loading="lazy"><figcaption>Macarrão</figcaption></figure>
+      <figure><img src="fotos/feijao.jpg" alt="Feijão de caldo, acompanhamento do prato comercial" width="520" height="282" loading="lazy"><figcaption>Feijão de caldo</figcaption></figure>
+      <figure><img src="fotos/salada.jpg" alt="Salada, acompanhamento do prato comercial" width="520" height="260" loading="lazy"><figcaption>Salada</figcaption></figure>
     </div>
   </div>
 </section>
@@ -212,12 +257,12 @@
 <footer class="rodape">
   <div class="wrap">
     <div>
-      <a class="marca" href="#topo"><img src="fotos/logo.jpg" alt="Kipaladar Restaurante" width="150" height="64"></a>
+      <a class="marca" href="#topo" aria-label="Voltar ao início"><img src="fotos/logo.jpg" alt="Kipaladar Restaurante" width="150" height="64" loading="lazy"></a>
       <p style="margin-top:16px">Avenida Cardeal da Silva, em frente ao nº 41 · ao lado do Edifício House Federação · Salvador, BA</p>
     </div>
     <div>
       <p><b style="color:#fff">Contato</b></p>
-      <p><a id="rod-wa" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p><a id="rod-wa" target="_blank" rel="noopener">WhatsApp do Kipaladar</a></p>
     </div>
     <div>
       <p style="font-size:13px">Seus dados (nome, telefone e endereço) são usados só para entregar o pedido e confirmar a reserva.</p>
@@ -240,8 +285,8 @@
 <dialog id="m-ok"></dialog>
 <div class="toast" id="toast"></div>
 
-<script src="assets/config.js?v=20261126181002"></script>
-<script src="assets/dados.js?v=20261126181002"></script>
-<script src="assets/site.js?v=20261126181002"></script>
+<script src="assets/config.js?v=20261127145428"></script>
+<script src="assets/dados.js?v=20261127145428"></script>
+<script src="assets/site.js?v=20261127145428"></script>
 </body>
 </html>

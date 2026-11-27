@@ -75,7 +75,7 @@
       return '<h3 class="cat-titulo" id="cat-' + c.id + '">' + U.esc(c.nome) + (tam ? '<small>' + U.esc(tam) + '</small>' : '') + '</h3><div class="itens">' +
         its.map(function (it) {
           var off = it.disponivel === false;
-          var foto = it.foto ? '<img class="foto" src="' + U.esc(it.foto) + '" alt="" loading="lazy">' : '<span class="foto vazia"><img src="fotos/icone.png" alt=""></span>';
+          var foto = it.foto ? '<img class="foto" src="' + U.esc(it.foto) + '" alt="' + U.esc(it.nome) + '" loading="lazy">' : '<span class="foto vazia"><img src="fotos/icone.png" alt=""></span>';
           return '<button class="item' + (off ? ' off' : '') + '" data-id="' + U.esc(it.id) + '"' + (off ? ' aria-disabled="true"' : '') + '>' + foto +
             '<span class="txt"><h4>' + U.esc(it.nome) + (off ? ' <span class="tag esg">Esgotado</span>' : it.destaque ? ' <span class="tag">Mais pedido</span>' : '') + '</h4>' +
             '<p>' + U.esc(it.descricao || '') + '</p><span class="rod">' + precoTexto(it) + (off ? '' : '<span class="mais">' + ico('mais') + '</span>') + '</span></span></button>';
@@ -102,7 +102,7 @@
   function abrirItem(it) {
     var m = $('#m-item'), multi = it.precos.length > 1;
     var outros = S.itens.filter(function (o) { return o.categoria === it.categoria && o.id !== it.id && o.meia && o.disponivel !== false; });
-    m.innerHTML = (it.foto ? '<img class="m-foto" src="' + U.esc(it.foto) + '" alt="">' : '') +
+    m.innerHTML = (it.foto ? '<img class="m-foto" src="' + U.esc(it.foto) + '" alt="' + U.esc(it.nome) + '">' : '') +
       '<button class="fechar m-x" data-x aria-label="Fechar">' + ico('x') + '</button>' +
       '<form method="dialog" id="f-item"><div class="m-corpo"><h3>' + U.esc(it.nome) + '</h3><p>' + U.esc(it.descricao || '') + '</p>' +
       (multi ? '<label>Tamanho</label><div class="opcs">' + it.precos.map(function (p, i) {

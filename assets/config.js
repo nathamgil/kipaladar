@@ -35,16 +35,16 @@ window.BN = {
   supabaseKey: '',
 
   /* ---- Horário (0 = domingo) ---------------------------------------
-     A CONFIRMAR: palpite de almoço comercial, seg a sáb, 11h às 15h.
+     Confirmado na visita de 17/11/2026: todo dia, 11h30 às 15h.
   ------------------------------------------------------------------ */
   horarios: {
-    0: { aberto: false, abre: '11:00', fecha: '15:00' },
-    1: { aberto: true,  abre: '11:00', fecha: '15:00' },
-    2: { aberto: true,  abre: '11:00', fecha: '15:00' },
-    3: { aberto: true,  abre: '11:00', fecha: '15:00' },
-    4: { aberto: true,  abre: '11:00', fecha: '15:00' },
-    5: { aberto: true,  abre: '11:00', fecha: '15:00' },
-    6: { aberto: true,  abre: '11:00', fecha: '15:00' }
+    0: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    1: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    2: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    3: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    4: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    5: { aberto: true,  abre: '11:30', fecha: '15:00' },
+    6: { aberto: true,  abre: '11:30', fecha: '15:00' }
   },
 
   // Acompanhamentos do flyer: vêm com todo prato comercial.

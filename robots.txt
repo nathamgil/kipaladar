@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /mesa/
+
+Sitemap: https://kipaladar.com.br/sitemap.xml

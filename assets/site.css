@@ -17,6 +17,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--creme);color:var(--texto);font:400 17px/1.55 var(--corpo);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 a{color:inherit}
 h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--tinta);letter-spacing:.5px;line-height:1;margin:0}
 h2{font-size:clamp(40px,6vw,64px)}
@@ -349,7 +350,7 @@ h2{font-size:clamp(36px,5.4vw,56px)}
 .hero h1{font-size:clamp(44px,7vw,80px)}
 .mosaico{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mosaico figure{margin:0;position:relative;border:2px solid var(--brasa);border-radius:12px;overflow:hidden;background:#000}
-.mosaico img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mosaico img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .mosaico figcaption{position:absolute;left:8px;bottom:8px;background:var(--brasa);color:var(--tinta);font:400 17px/1 var(--script);padding:6px 10px 7px;border-radius:6px;transform:rotate(-3deg)}
 .cab .marca img{height:56px}
 @media (min-width:980px){ .hero .wrap.hero-in{grid-template-columns:1.05fr 1fr;padding-top:64px;padding-bottom:72px} .mosaico figcaption{font-size:20px} }
